@@ -2,14 +2,12 @@ package main;
 
 public class Com {
 	int hand;
-	String name;
-	String[] hands = {"グー", "チョキ", "パー"};
+	String name = "コム";
+	final String[] HANDS = {"グー", "チョキ", "パー"};
 	
-	public Com() {
-		this.name = "コム";
-	}
+	
 	public void printHand() {
-        System.out.println(this.name + "の手は" + hands[this.hand] + "です");
+        System.out.println(this.name + "の手は" + this.hand + "です");
     }
 
 }
