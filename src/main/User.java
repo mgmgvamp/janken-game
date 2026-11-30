@@ -2,9 +2,6 @@ package main;
 
 public class User {
 	int hand;
-<<<<<<< HEAD
-}
-=======
 	String name;
 	String[] hands = {"グー", "チョキ", "パー"};
 	
@@ -20,4 +17,4 @@ public class User {
 
 
 
->>>>>>> ver2
+
