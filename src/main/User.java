@@ -1,7 +1,7 @@
 package main;
 
 public class User {
-<<<<<<< HEAD
+
 	int hand;
 	String name = "ユーザー";
 	final String[] HANDS = {"グー", "チョキ", "パー"};
@@ -13,11 +13,3 @@ public class User {
 
 }
 
-
-
-
-
-=======
-
-}
->>>>>>> parent of 6d6b82c (ver2できた)
